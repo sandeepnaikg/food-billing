@@ -5,7 +5,7 @@ It allows a user to order **Veg** or **Non-Veg** items, add multiple items, and 
 
 ---
 
-## 🚀 Features
+## Features
 - Interactive **step-by-step order process**  
 - Separate menus for **Veg** and **Non-Veg** items  
 - Multiple item selection (looped ordering until the user stops)  
@@ -14,7 +14,7 @@ It allows a user to order **Veg** or **Non-Veg** items, add multiple items, and 
 
 ---
 
-## 📋 Menu
+##  Menu
 
 ### Veg Items
 1. Veg Biriyani – ₹180  
@@ -32,7 +32,7 @@ It allows a user to order **Veg** or **Non-Veg** items, add multiple items, and 
 
 ---
 
-## 🖥️ How It Works
+##  How It Works
 1. User presses **`s`** to start the order.  
 2. Chooses menu type:  
    - **`a`** → Veg items  
