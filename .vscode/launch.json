@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/sandeepnaik/Desktop/foodbilling/Online-food-billing",
+      "program": "/Users/sandeepnaik/Desktop/foodbilling/Online-food-billing/build/Debug/outDebug"
+    }
+  ]
+}
